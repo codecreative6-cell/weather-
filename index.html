@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>India Weather Dashboard</h1>
+      <p>Real-time weather data for all Indian states and cities</p>
+    </div>
+
+    <div class="search-section">
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name (e.g., Mumbai, Delhi, Bangalore)">
+        <select id="stateSelect">
+          <option value="">Select State</option>
+        </select>
+        <button onclick="searchWeather()">Search</button>
+        <button onclick="loadAllStates()">All State Capitals</button>
+      </div>
+
+      <div class="quick-cities">
+        <div class="quick-city" onclick="quickSearch('Mumbai')">Mumbai</div>
+        <div class="quick-city" onclick="quickSearch('Delhi')">Delhi</div>
+        <div class="quick-city" onclick="quickSearch('Bangalore')">Bangalore</div>
+        <div class="quick-city" onclick="quickSearch('Kolkata')">Kolkata</div>
+        <div class="quick-city" onclick="quickSearch('Chennai')">Chennai</div>
+        <div class="quick-city" onclick="quickSearch('Hyderabad')">Hyderabad</div>
+        <div class="quick-city" onclick="quickSearch('Pune')">Pune</div>
+        <div class="quick-city" onclick="quickSearch('Ahmedabad')">Ahmedabad</div>
+      </div>
+    </div>
+
+    <div id="weatherResults"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
